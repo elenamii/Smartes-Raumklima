@@ -1,4 +1,4 @@
-# Smartes-Raumklima
+# Innenraumluftqualität
 
 1. Staubwerte zu messen
 2. per MQTT zu senden
